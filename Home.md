@@ -34,29 +34,29 @@ You are encouraged to contribute to the project with new libraries, bug fixes, f
 
 - [Wiki Home](home)
 - Basic Concepts
-    - [Directory structure](concept/dir-structure)
-    - [Config files](concept/config)
-    - [URL Routing](concept/url-routing)
-    - [HTML Templating](concept/templating)
+    - [Directory structure](dir-structure)
+    - [Config files](config)
+    - [URL Routing](url-routing)
+    - [HTML Templating](templating)
 - [Usage](usage)
 - [Libraries](libraries)
 - [Hooks](hooks)
 - [Logging](logging)
 - [Benchmarking](benchmarking)
 - Existing libraries
-    - [Translation/Localization](lib/lang) - `lib_lang`
-    - [MySQL Database](lib/db) - `lib_db`
-    - [Disk based data/configuration storage](lib/data) - `lib_data`
-    - [Authentication](lib/auth) - `lib_auth` and `lib_auth2`
-    - [Caching](lib/cache) - `lib_cache`
-    - [Content Filtering](lib/filter) - `lib_filter`
-    - [Useful snippets](lib/func) - `lib_func`
-    - [Spintax](lib/spintax) - `lib_spintax`
+    - [Translation/Localization](lib-lang) - `lib_lang`
+    - [MySQL Database](lib-db) - `lib_db`
+    - [Disk based data/configuration storage](lib-data) - `lib_data`
+    - [Authentication](lib-auth) - `lib_auth` and `lib_auth2`
+    - [Caching](lib-cache) - `lib_cache`
+    - [Content Filtering](lib-filter) - `lib_filter`
+    - [Useful snippets](lib-func) - `lib_func`
+    - [Spintax](lib-spintax) - `lib_spintax`
     - [OpenID](openid) - `lib_openid`
-    - [Facebook Graph API](lib/fb) - `lib_fb`
-    - [Amazon Web Services](lib/aws) - S3 - `lib_aws`
-    - [Several small APIs - bit.ly, tumblr, etc.](lib/apis) - `lib_apis`
-    - [HTML forms](lib/form) - `lib_form`
+    - [Facebook Graph API](lib-fb) - `lib_fb`
+    - [Amazon Web Services](lib-aws) - S3 - `lib_aws`
+    - [Several small APIs - bit.ly, tumblr, etc.](lib-apis) - `lib_apis`
+    - [HTML forms](lib-form) - `lib_form`
 - [Contributing](contribute)
 - [Download](#Download)
 - [Made with ui](made-with)
