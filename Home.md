@@ -28,7 +28,7 @@ ui is licensed under **gnu bla bla license** and **free to use and modify for pe
 
 Please use the [issue tracker](../issues "ui issue tracker") to report any bugs, feature requests or suggestions in general.
 
-You are encouraged to contribute to the project with new libraries, bug fixes, features, wiki additions, etc. Fork the git repo using [this link](../fork). Please see [how to contribute](contribute) for details.
+You are encouraged to contribute to the project with new libraries, bug fixes, features, wiki additions, etc. Please see [how to contribute](contribute) for details.
 
 ## Wiki Index
 
