@@ -8,7 +8,9 @@ With prime focus on minimal-overhead and flexibility, most features are modularl
 
 ## Download
 
-ui is licensed under **gnu bla bla license** and **free to use and modify for personal and commercial purposes**. However, please contribute to the project by pushing any bug-fixes, libraries or general features you code. 
+ui is licensed under Apache License, Version 2.0
+
+It is free to use and modify for personal and commercial purposes. However, please [contribute to the project](home#bugs-and-suggestions).
  
 
 - [Download](../archive/v1.0.zip) latest stable version (v1.0)
@@ -57,8 +59,8 @@ You are encouraged to contribute to the project with new libraries, bug fixes, f
     - [Amazon Web Services](lib-aws) - S3 - `lib_aws`
     - [Several small APIs - bit.ly, tumblr, etc.](lib-apis) - `lib_apis`
     - [HTML forms](lib-form) - `lib_form`
-- [Contributing](#bugs-and-suggestions)
-- [Download](#download)
+- [Contributing](home#bugs-and-suggestions)
+- [Download](home#download)
 - [Made with ui](made-with)
 - [License](../blob/master/LICENSE)
 
