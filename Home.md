@@ -11,8 +11,8 @@ With prime focus on minimal-overhead and flexibility, most features are modularl
 ui is licensed under **gnu bla bla license** and **free to use and modify for personal and commercial purposes**. However, please contribute to the project by pushing any bug-fixes, libraries or general features you code. 
  
 
-- [Download](../get/v1.1.zip) latest stable version (v1.1)
-- [Download](../get/master.zip) zipped master/HEAD
+- [Download](../archive/v1.0.zip) latest stable version (v1.0)
+- [Download](../archive/master.zip) zipped master/HEAD
 - Clone using *git* `git clone http://git.theappbin.com/ui`
 - [Browse source code](../src) online
 - Examples

@@ -1,0 +1,4 @@
+ - routing via PATH_INFO
+ - the deepest .php that exists in the app directory is called, in case the actual requested resource does not exist.
+ - The additional parameters are passed to the called script as $_PARAM
+ - if a directory name is called, then the index.php (if present) is called. if no index.php is found, the directory name is passed as a parameter

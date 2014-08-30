@@ -1,0 +1,11 @@
+{$libname} is recommended to be lowercase
+with filename 
+	/lib/lib_{$libname}.php
+or
+	/lib/{$libname}/lib_{$libname}.php
+load with 
+	/ui/load_lib($libname)
+use with 
+	/ui/{$libname}/func_name()
+	
+define everything under ui\{$libname} namespace, preferably.
