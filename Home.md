@@ -14,21 +14,21 @@ ui is licensed under **gnu bla bla license** and **free to use and modify for pe
 - [Download](../archive/v1.0.zip) latest stable version (v1.0)
 - [Download](../archive/master.zip) zipped master/HEAD
 - Clone using *git* `git clone http://git.theappbin.com/ui`
-- [Browse source code](../src) online
+- [Browse source code](../) online
 - Examples
     - Static 4-page website using bootstrap template - [demo](http://theappbin.com/demo/ui/static) - [download](ui-example-static.zip)
      
 ## Requirements
 
 - ui uses PHP namespaces and hence requires at least PHP 5.
-- Fully featured URL routing requires .htaccess support, mod_rewrite and PATH\_INFO enabled. However, URL routing will work partially with all or some of these disabled (detailed in [url routing](concept/url-routing)).
+- Fully featured URL routing requires .htaccess support, mod_rewrite and PATH\_INFO enabled. However, URL routing will work partially with all or some of these disabled (detailed in [url routing](url-routing)).
 - Depending upon the libraries you use, you might need CURL or other dependencies.
 
 ## Bugs and Suggestions
 
 Please use the [issue tracker](../issues "ui issue tracker") to report any bugs, feature requests or suggestions in general.
 
-You are encouraged to contribute to the project with new libraries, bug fixes, features, wiki additions, etc. Please see [how to contribute](contribute) for details.
+You are encouraged to contribute to the project with new libraries, bug fixes, features, wiki additions, etc. Please see [how to fork a repo](https://help.github.com/articles/fork-a-repo) for details.
 
 ## Wiki Index
 
@@ -57,10 +57,10 @@ You are encouraged to contribute to the project with new libraries, bug fixes, f
     - [Amazon Web Services](lib-aws) - S3 - `lib_aws`
     - [Several small APIs - bit.ly, tumblr, etc.](lib-apis) - `lib_apis`
     - [HTML forms](lib-form) - `lib_form`
-- [Contributing](contribute)
-- [Download](#Download)
+- [Contributing](#bugs-and-suggestions)
+- [Download](#download)
 - [Made with ui](made-with)
-- [License](license)
+- [License](../blob/master/LICENSE)
 
 ### About me
 
