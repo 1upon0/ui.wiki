@@ -15,7 +15,7 @@ It is free to use and modify for personal and commercial purposes. However, plea
 
 - [Download](../archive/v1.0.zip) latest stable version (v1.0)
 - [Download](../archive/master.zip) zipped master/HEAD
-- Clone using *git* `git clone http://git.theappbin.com/ui`
+- Clone using *git* `git clone https://github.com/1upon0/ui.git`
 - [Browse source code](../) online
 - Examples
     - Static 4-page website using bootstrap template - [demo](http://theappbin.com/demo/ui/static) - [download](ui-example-static.zip)
