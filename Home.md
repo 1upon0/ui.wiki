@@ -63,9 +63,3 @@ You are encouraged to contribute to the project with new libraries, bug fixes, f
 - [Download](home#download)
 - [Made with ui](made-with)
 - [License](../blob/master/LICENSE)
-
-### About me
-
-![Yash Gupta](https://graph.facebook.com/yash.technofreak/picture?height=128)
-
-I am Yash Gupta, presently doing a major in *Computer Science* from *[Indian Institute of Technology, New Delhi](http://www.iitd.ac.in/ "Link to IITD website")*. I like to code ([available as a freelancer](http://thetechnofreak.com/contact)), listen to music and play *DotA*. You can reach me via [my website](http://thetechnofreak.com/contact) or email me at `yashg2 at gmail.com`. I am also on [facebook](http://facebook.com/yash.technofreak).
